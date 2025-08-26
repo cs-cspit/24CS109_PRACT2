@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #ffffff);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content h3 {
+      color: #004080;
+      margin-top: 20px;
+    }
+
+    .content ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+    }
+
+    .content ul li::before {
+      content: "✔";
+      color: #004080;
+      margin-right: 8px;
+    }
+
+    .image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image img {
+      max-width: 100%;
+      border-radius: 10px;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-home {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .back-home a {
+      text-decoration: none;
+      color: white;
+      background-color: #004080;
+      padding: 12px 20px;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+
+    .back-home a:hover {
+      background-color: #003366;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+
+      .back-home {
+        padding: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About CHARUSAT</h1>
+  </header>
+
+  <main>
+    <div class="content">
+      <p>CHARUSAT Institute of Science and Technology is committed to providing world-class technical education with innovation and excellence.</p>
+
+      <h3>Why Choose Us?</h3>
+      <ul>
+        <li>Top-ranked faculty</li>
+        <li>Industry-connected programs</li>
+        <li>Hands-on labs and workshops</li>
+        <li>100% placement assistance</li>
+      </ul>
+
+      <p style="margin-top: 20px;">Explore opportunities. Build your future with <strong>KISP</strong>.</p>
+    </div>
+
+    <div class="image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdfFcgYuEPFFcWRSUhuC89sPxPvdWLYgJvoQ&s" alt=" CHARUSAT Campus">
+    </div>
+  </main>
+
+  <div class="back-home">
+    <a href="home.html">← Return to Home</a>
+  </div>
+
+</body>
+</html>

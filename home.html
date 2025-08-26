@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home -   CHARUSAT Student Portal</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: url('https://bestow.in/assets/img/charusat-university/Charusat-logo-mood-04.webp') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wrapper {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: rgba(0, 51, 102, 0.7);
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    /* Navigation Bar - Flexbox */
+    nav.navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background-color: rgba(0, 64, 128, 0.8);
+    }
+
+    nav.navbar a {
+      flex: 1 1 120px;
+      max-width: 140px;
+      padding: 12px 10px;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+
+    nav.navbar a:hover {
+      background-color: rgba(0, 102, 204, 0.9);
+      transform: scale(1.05);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .intro {
+      max-width: 800px;
+      padding: 30px;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .intro p {
+      font-size: 20px;
+      line-height: 1.8;
+      color: #f2f2f2;
+    }
+
+    footer {
+      background-color: rgba(0, 51, 102, 0.75);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      header {
+        font-size: 26px;
+      }
+
+      .intro {
+        padding: 25px;
+      }
+
+      .intro h2 {
+        font-size: 24px;
+      }
+
+      .intro p {
+        font-size: 18px;
+      }
+
+      nav.navbar a {
+        flex: 1 1 33%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        font-size: 24px;
+        padding: 15px;
+      }
+
+      .intro {
+        padding: 20px;
+      }
+
+      .intro h2 {
+        font-size: 22px;
+      }
+
+      .intro p {
+        font-size: 16px;
+      }
+
+      nav.navbar a {
+        flex: 1 1 50%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        font-size: 20px;
+      }
+
+      nav.navbar a {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+  
+    <header>
+      <h1>🎓 CHARUSAT Student Portal </h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <a href="home.html">🏠 Home</a>
+      <a href="login.html">🔐 Login</a>
+      <a href="profile.html">👤 Profile</a>
+      <a href="registration.html">📝 Registration</a>
+      <a href="courses.html">📚 Courses</a>
+      <a href="results.html">📊 Results</a>
+      <a href="about.html">ℹ️ About</a>
+      <a href="feedback.html">💬 Feedback</a>
+      <a href="announcements.html">📢 Announcements</a>
+      <a href="contact.html">📞 Contact</a>
+    </nav>
+
+   
+    <main>
+    
+    </main>
+
+  </div>
+
+
+  <footer>
+    &copy; 2025 CHARUSAT Institute of Technology. All Rights Reserved. 🏫
+  </footer>
+
+</body>
+</html>
